@@ -2,40 +2,41 @@ body {
   margin: 0;
   padding: 0;
 }
-.hero-section {
+.hero {
   display: flex;
   background: gainsboro;
   height: 100dvh;
   position: relative;
 }
 
-.content-wrapper {
+.hero__content {
   position: absolute;
   inset: 0;
   width: 100%;
   padding-top: 10%;
 }
 
-.main-content {
+.hero__container {
   display: flex;
   margin: auto;
   max-width: 1400px;
 }
 
-.left-side {
+.hero__bg-left {
   flex: 1;
 }
 
-.left-top {
-  height: 100px;
-  width: 300px;
+.hero__logo {
+  height: 50px;
+  width: 50px;
   border: 1px solid gray;
 }
 
-.left-p {
+.hero__description {
   max-width: 60%;
 }
-.right-side {
+
+.hero__bg-slant {
   flex: 1;
   background-color: skyblue;
   clip-path: polygon(35% 0, 100% 0, 100% 100%, 0% 100%);
@@ -46,12 +47,12 @@ body {
   align-items: center;
 }
 
-.search-flight {
+.flight-search {
   flex: 1;
   display: flex;
 }
 
-.search-flight-main {
+.flight-search__card {
   justify-content: end;
   border: 1px solid steelblue;
   border-radius: 8px;
@@ -60,7 +61,7 @@ body {
   background-color: white;
 }
 
-.content-left {
+.hero__info {
   flex: 1;
   display: flex;
   flex-direction: column;
