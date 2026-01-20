@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.hero {
+  display: flex;
+  background: gainsboro;
+  height: 100dvh;
+  position: relative;
+}
+
+.hero__content {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  padding-top: 10%;
+}
+
+.hero__container {
+  display: flex;
+  margin: auto;
+  max-width: 1400px;
+}
+
+.hero__bg-left {
+  flex: 1;
+}
+
+.hero__logo {
+  height: 50px;
+  width: 50px;
+  border: 1px solid gray;
+}
+
+.hero__description {
+  max-width: 60%;
+}
+
+.hero__bg-slant {
+  flex: 1;
+  background-color: skyblue;
+  clip-path: polygon(35% 0, 100% 0, 100% 100%, 0% 100%);
+  margin-left: -300px;
+  overflow: visible;
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+
+.flight-search {
+  flex: 1;
+  display: flex;
+}
+
+.flight-search__card {
+  justify-content: end;
+  border: 1px solid steelblue;
+  border-radius: 8px;
+  height: 600px;
+  width: 100%;
+  background-color: white;
+}
+
+.hero__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
