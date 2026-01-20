@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.hero-section {
+  display: flex;
+  background: gainsboro;
+  height: 100dvh;
+  position: relative;
+}
+
+.content-wrapper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  padding-top: 10%;
+}
+
+.main-content {
+  display: flex;
+  margin: auto;
+  max-width: 1400px;
+}
+
+.left-side {
+  flex: 1;
+}
+
+.left-top {
+  height: 100px;
+  width: 300px;
+  border: 1px solid gray;
+}
+
+.left-p {
+  max-width: 60%;
+}
+.right-side {
+  flex: 1;
+  background-color: skyblue;
+  clip-path: polygon(35% 0, 100% 0, 100% 100%, 0% 100%);
+  margin-left: -300px;
+  overflow: visible;
+  display: flex;
+  position: relative;
+  align-items: center;
+}
+
+.search-flight {
+  flex: 1;
+  display: flex;
+}
+
+.search-flight-main {
+  justify-content: end;
+  border: 1px solid steelblue;
+  border-radius: 8px;
+  height: 600px;
+  width: 100%;
+  background-color: white;
+}
+
+.content-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
